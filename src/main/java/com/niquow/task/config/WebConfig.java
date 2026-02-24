@@ -53,7 +53,6 @@ public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addViewControllers(ViewControllerRegistry registry) {
-        // Option A: directly show the users list (most natural for your CRUD app)
         registry.addViewController("/")
                 .setViewName("redirect:/users");
     }
